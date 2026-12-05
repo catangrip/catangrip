@@ -6,7 +6,7 @@
 agent for four-player *Settlers of Catan* that beats the strongest bots of the open-source
 [Catanatron](https://github.com/bcollazo/catanatron) simulator.
 
-Erik Kizior, Ben Nguyen, Deepro Pasha, Erick Rodriguez (Stanford University, CS230: Deep Learning)
+Erik Kizior, Ben Nguyen, Deepro Pasha, Erick Rodriguez (Stanford University, CS230: Deep Learning Fall 2026)
 
 📄 [Paper](docs/catangrip_paper.pdf) · 🖼️ [Poster](docs/catangrip_poster.pdf) · 📚 [Experiment docs](docs/README.md)
 
