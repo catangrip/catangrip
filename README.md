@@ -120,7 +120,7 @@ training machine. So a rerun plays different games and agrees within the confide
 Each step's settings and results are in the docs and model cards.
 
 ```bash
-# 1. Data: 40,000 games of four F bots, about 13M moves and 28 GB (about 3 h on 32 cores)
+# 1. Data: 40,000 games of four F bots, about 13.2M moves and 28 GB (about 3 h on 32 cores)
 python scripts/data/generate_dataset.py configs/datasets/il_f4_v2.toml
 
 # 2. Imitation: the GNN (about 22 min per epoch on one L4 GPU; see models/gnn_imitation/)
