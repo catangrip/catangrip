@@ -1,0 +1,7 @@
+candidate,opponent,games,wins,win_rate,ci_low,ci_high,avg_place,avg_vps,truncated,seat_counts,sec_per_game
+IL:/opt/ml/checkpoints/V3s1/policy.pt,F,1600,557,0.3481,0.3252,0.3718,2.1231,7.3969,0,393/405/412/390,1.2084
+IL:/opt/ml/checkpoints/V3s1/policy.pt,AB,1600,420,0.2625,0.2415,0.2846,2.2944,6.9444,0,380/391/419/410,33.5496
+LA:/opt/ml/checkpoints/V3s1/policy.pt:0.25,F,1600,687,0.4294,0.4053,0.4538,1.9937,7.6969,0,404/416/391/389,2.0492
+LA:/opt/ml/checkpoints/V3s1/policy.pt:0.25,AB,1600,524,0.3275,0.3049,0.3509,2.2125,7.1606,0,376/407/405/412,34.0712
+TS:/opt/ml/checkpoints/V3s1/policy.pt:0.25:8:3,F,1600,739,0.4619,0.4376,0.4864,1.9988,7.6413,0,381/418/406/395,13.7565
+TS:/opt/ml/checkpoints/V3s1/policy.pt:0.25:8:3,AB,1600,559,0.3494,0.3264,0.3731,2.2256,7.0531,0,395/438/376/391,44.4657

@@ -1,0 +1,23 @@
+# Imitation learning v2: 40,000 more games of four ValueFunction (F) bots.
+# Same settings as il_f4_v1 except the seed, so no game repeats one in il_f4_v1.
+# Every move is an F move, so every row is a policy training example.
+# 13.2M moves and ~28 GB in data/raw/. il_f4_v1 took 84 min for 10,000 games on
+# 16 cores (about 2 games/s including writing files), so expect ~3 h on 32 cores.
+
+name = "il_f4_v2"
+output_dir = "data/raw"
+seed = 231
+include_board_tensor = false
+save_json = true             # needed by the trainer, for each move's acting seat
+split = { train = 0.8, val = 0.1, test = 0.1 }   # assigned per game, never per move
+
+[game]
+map_type = "BASE"
+vps_to_win = 10
+discard_limit = 7
+
+[[matchups]]
+name = "expert_F4"
+players = ["F", "F", "F", "F"]
+games = 40000
+use_for = ["policy", "value"]

@@ -1,0 +1,6 @@
+candidate,opponent,games,wins,win_rate,ci_low,ci_high,avg_place,avg_vps,truncated,seat_counts,sec_per_game
+IL:runs/aws/imi-erick-cnn64-v2-fd61e0/run/best.pt,F,400,91,0.2275,0.1891,0.2711,2.4225,6.635,0,113/93/106/88,1.6761
+LA:runs/aws/imi-erick-cnn64-v2-fd61e0/run/best.pt:0.1,F,400,111,0.2775,0.2359,0.3233,2.375,6.8625,0,98/98/102/102,3.892
+LA:runs/aws/imi-erick-cnn64-v2-fd61e0/run/best.pt:0.25,F,400,114,0.285,0.243,0.3311,2.3325,6.875,0,112/101/92/95,3.7417
+LA:runs/aws/imi-erick-cnn64-v2-fd61e0/run/best.pt:0.5,F,400,92,0.23,0.1914,0.2737,2.3775,6.7325,0,103/105/101/91,3.6603
+LA:runs/aws/imi-erick-cnn64-v2-fd61e0/run/best.pt:1,F,400,73,0.1825,0.1477,0.2233,2.525,6.54,0,99/91/96/114,3.8798

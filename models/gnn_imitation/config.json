@@ -1,0 +1,21 @@
+{
+  "num_layers": 4,
+  "architecture": "gnn",
+  "policy_strategy": "action_balanced",
+  "value_target": "win",
+  "auxiliary_weight": 0.0,
+  "epochs": 10,
+  "warmup_epochs": 3,
+  "batch_size": 512,
+  "learning_rate": 0.0003,
+  "hidden_size": 128,
+  "seed": 230,
+  "beta": 1.0,
+  "weight_cap": 10.0,
+  "dataset_dir": "/opt/ml/input/data/dataset",
+  "device": "cuda",
+  "torch_version": "2.9.0+cu130",
+  "action_encoding": "deepro_actor_relative_v1",
+  "policy_metrics": "unmasked, expert rows only",
+  "skip_test": false
+}

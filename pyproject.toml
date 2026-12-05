@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=77.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "catangrip"
+version = "1.0.0"
+description = "CatanGRIP: a 4-player Catan agent from graph-network imitation, reinforcement learning and turn search"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+    { name = "Erik Kizior", email = "ekizior@stanford.edu" },
+    { name = "Ben Nguyen", email = "benvn@stanford.edu" },
+    { name = "Deepro Pasha", email = "dpasha1@stanford.edu" },
+    { name = "Erick Rodriguez", email = "enrique9@stanford.edu" },
+]
+requires-python = ">=3.12"
+# Catanatron is installed separately from the submodule: pip install -e "./catanatron[gym]"
+dependencies = ["numpy", "pandas", "pyarrow", "torch>=2.6"]
+
+[project.optional-dependencies]
+# Tests and figures
+dev = ["matplotlib", "pytest"]
+# Reinforcement learning (catangrip/rl, scripts/train/train_ppo.py)
+rl = ["sb3-contrib>=2.3", "gymnasium"]
+
+[tool.setuptools.packages.find]
+include = ["catangrip*"]

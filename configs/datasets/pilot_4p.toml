@@ -1,0 +1,53 @@
+# Pilot: the same matchups as milestone_4p_v1 with 20 games each.
+# Run it first; the manifest's `seconds` field tells us what the full dataset will cost.
+
+name = "pilot_4p"
+output_dir = "data/raw"
+seed = 230                   # every game's seed is derived from this, the matchup name and the game index
+include_board_tensor = false
+save_json = true             # full game logs, so we can re-encode without re-simulating
+split = { train = 0.8, val = 0.1, test = 0.1 }   # assigned per game, never per move
+
+[game]
+map_type = "BASE"
+vps_to_win = 10
+discard_limit = 7
+
+# use_for: "policy" = every seat is a strong bot, so every move is worth imitating.
+#          "value"  = the outcome labels are useful even if some seats are weak.
+
+[[matchups]]
+name = "expert_AB4"
+players = ["AB", "AB", "AB", "AB"]
+games = 20
+use_for = ["policy", "value"]
+
+[[matchups]]
+name = "expert_AB2-F2"
+players = ["AB", "AB", "F", "F"]
+games = 20
+use_for = ["policy", "value"]
+
+[[matchups]]
+name = "expert_F4"
+players = ["F", "F", "F", "F"]
+games = 20
+use_for = ["policy", "value"]
+
+[[matchups]]
+name = "mixed_AB-F-W-R"
+players = ["AB", "F", "W", "R"]
+games = 20
+use_for = ["value"]
+
+[[matchups]]
+name = "mixed_F-W-W-R"
+players = ["F", "W", "W", "R"]
+games = 20
+use_for = ["value"]
+
+[[matchups]]
+name = "weak_W2-R2"
+players = ["W", "W", "R", "R"]
+games = 20
+use_for = ["value"]

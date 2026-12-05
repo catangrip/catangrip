@@ -1,0 +1,5 @@
+candidate,opponent,games,wins,win_rate,ci_low,ci_high,avg_place,avg_vps,truncated,seat_counts,sec_per_game
+LA:/opt/ml/input/data/dataset/B/policy.pt:0.25,AB,1600,458,0.2863,0.2646,0.3089,2.2719,6.9594,0,433/394/370/403,31.6699
+LA:/opt/ml/input/data/dataset/E/policy.pt:0.25,AB,1600,408,0.255,0.2342,0.2769,2.3631,6.7962,0,393/412/372/423,33.5345
+IL:/opt/ml/input/data/dataset/A/policy.pt,AB,1600,368,0.23,0.21,0.2513,2.4144,6.6344,0,388/382/401/429,30.6915
+IL:/opt/ml/input/data/dataset/E/policy.pt,AB,1600,356,0.2225,0.2028,0.2435,2.4406,6.56,0,415/420/362/403,31.8222

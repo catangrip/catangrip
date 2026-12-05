@@ -1,0 +1,11 @@
+candidate,opponent,games,wins,win_rate,ci_low,ci_high,avg_place,avg_vps,truncated,seat_counts,sec_per_game
+IL:runs/aws/run-bennis1-gnn-ppo-a-a900a1/A/policy_500016.pt,F,1600,407,0.2544,0.2336,0.2763,2.3675,6.7663,0,386/423/394/397,0.4928
+IL:runs/aws/run-bennis1-gnn-ppo-a-a900a1/A/policy_1000032.pt,F,1600,426,0.2662,0.2452,0.2884,2.3069,6.9356,0,408/382/408/402,0.4939
+IL:runs/aws/run-bennis1-gnn-ppo-a-a900a1/A/policy_1500000.pt,F,1600,445,0.2781,0.2567,0.3006,2.3006,6.9512,0,379/426/408/387,0.4881
+IL:runs/aws/run-bennis1-gnn-ppo-a-a900a1/A/policy.pt,F,1600,454,0.2838,0.2622,0.3063,2.2956,7.005,0,385/386/424/405,0.4918
+IL:runs/aws/run-bennis1-rl-r2-8370bb/R2/V3/policy_500016.pt,F,1600,482,0.3013,0.2793,0.3242,2.235,7.1063,0,420/380/401/399,0.4892
+IL:runs/aws/run-bennis1-rl-r2-8370bb/R2/V3/policy_1000032.pt,F,1600,482,0.3013,0.2793,0.3242,2.2319,7.0931,0,384/417/401/398,0.4901
+IL:runs/aws/run-bennis1-rl-r2-8370bb/R2/V3/policy_1500000.pt,F,1600,520,0.325,0.3025,0.3483,2.245,7.2131,0,394/384/397/425,0.4852
+IL:runs/aws/run-erik-v3-seed1-10545e/V3s1/policy_500016.pt,F,1600,480,0.3,0.278,0.3229,2.2475,7.0613,0,399/400/418/383,0.4939
+IL:runs/aws/run-erik-v3-seed1-10545e/V3s1/policy_1000032.pt,F,1600,521,0.3256,0.3031,0.349,2.2156,7.15,0,385/409/385/421,0.4766
+IL:runs/aws/run-erik-v3-seed1-10545e/V3s1/policy_1500000.pt,F,1600,567,0.3544,0.3313,0.3781,2.1581,7.3694,0,411/391/379/419,0.4855

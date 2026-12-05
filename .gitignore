@@ -1,0 +1,11 @@
+.DS_Store
+# Python
+__pycache__/
+*.egg-info/
+venv/
+.venv/
+.pytest_cache/
+
+# Generated data and your own training and evaluation outputs
+/data/
+/runs/

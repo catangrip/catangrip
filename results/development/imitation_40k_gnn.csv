@@ -1,0 +1,3 @@
+candidate,opponent,games,wins,win_rate,ci_low,ci_high,avg_place,avg_vps,truncated,seat_counts,sec_per_game
+IL:runs/aws/imi-erik-gnn128-v2-9c52e6/run/best.pt,F,400,97,0.2425,0.2031,0.2868,2.3975,6.695,0,103/106/104/87,0.5087
+F,F,400,104,0.26,0.2194,0.3051,2.36,6.8075,0,99/103/96/102,0.4867

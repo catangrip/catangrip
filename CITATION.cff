@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this code or these models, please cite them as below."
+title: "CatanGRIP: Catan Graph Network, Reinforcement Learning, Imitation-Based Problem Solving"
+version: 1.0.0
+date-released: 2026-12-04
+license: MIT
+authors:
+  - family-names: Kizior
+    given-names: Erik
+    email: ekizior@stanford.edu
+    affiliation: Stanford University
+  - family-names: Nguyen
+    given-names: Ben
+    email: benvn@stanford.edu
+    affiliation: Stanford University
+  - family-names: Pasha
+    given-names: Deepro
+    email: dpasha1@stanford.edu
+    affiliation: Stanford University
+  - family-names: Rodriguez
+    given-names: Erick
+    email: enrique9@stanford.edu
+    affiliation: Stanford University
+abstract: >-
+  A deep learning agent for four-player Settlers of Catan on the Catanatron simulator. A graph neural
+  network imitates Catanatron's ValueFunctionPlayer, proximal policy optimization fine-tunes it against
+  the built-in bots with a KL anchor, and a short search over the rest of the agent's own turn uses the
+  policy to pick candidate moves and the value to compare them. The final agent wins 45.1% of games
+  against three ValueFunctionPlayer bots and 38.8% against three AlphaBeta bots, where 25% is even.
+keywords:
+  - Settlers of Catan
+  - reinforcement learning
+  - imitation learning
+  - graph neural networks
+  - game search

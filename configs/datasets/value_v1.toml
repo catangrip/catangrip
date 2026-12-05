@@ -1,0 +1,35 @@
+# Value data v1: positions from all four players' views, for training a value that search can
+# use (docs/search.md, catangrip/value/data.py). No per-move tables: value only.
+#
+# Two kinds of games, 20,000 each:
+# - expert_F4: four F bots, the same kind of games as il_f4_v2 (new seed).
+# - search_LA_F3: our best agent (LA: GNN value + 0.25 x log policy) against three F bots, so
+#   the value also sees the positions our search reaches (seats are shuffled per game).
+#
+# A random 25% of positions are recorded, each from all four views: ~300 rows per game
+# (~25 KB compressed; 40,000 games ~1 GB).
+name = "value_v1"
+output_dir = "data/raw"
+seed = 232
+include_board_tensor = false
+save_json = false
+save_parquet = false
+value_sample = 0.25
+split = { train = 0.8, val = 0.1, test = 0.1 }   # assigned per game, never per move
+
+[game]
+map_type = "BASE"
+vps_to_win = 10
+discard_limit = 7
+
+[[matchups]]
+name = "expert_F4"
+players = ["F", "F", "F", "F"]
+games = 20000
+use_for = ["value"]
+
+[[matchups]]
+name = "search_LA_F3"
+players = ["LA:models/gnn_imitation/best.pt:0.25", "F", "F", "F"]
+games = 20000
+use_for = ["value"]

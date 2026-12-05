@@ -1,0 +1,3 @@
+candidate,opponent,games,wins,win_rate,ci_low,ci_high,avg_place,avg_vps,truncated,seat_counts,sec_per_game
+IL:runs/gnn_il_f4_v2_128x4/best.pt,F,1000,227,0.227,0.2021,0.254,2.419,6.7,0,245/235/253/267,0.463
+F,F,1000,285,0.285,0.2579,0.3138,2.299,6.961,0,250/244/263/243,0.4849

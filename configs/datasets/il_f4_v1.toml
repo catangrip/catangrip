@@ -1,0 +1,21 @@
+# Imitation learning v1: 10,000 games of four ValueFunction (F) bots.
+# Every move is an F move, so every row is a policy training example.
+# 3.3M moves, ~7 GB in data/raw/.
+
+name = "il_f4_v1"
+output_dir = "data/raw"
+seed = 230
+include_board_tensor = false
+save_json = true             # needed by load_dataset.py for acting_seat / acting_bot
+split = { train = 0.8, val = 0.1, test = 0.1 }   # assigned per game, never per move
+
+[game]
+map_type = "BASE"
+vps_to_win = 10
+discard_limit = 7
+
+[[matchups]]
+name = "expert_F4"
+players = ["F", "F", "F", "F"]
+games = 10000
+use_for = ["policy", "value"]
