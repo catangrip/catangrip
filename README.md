@@ -19,6 +19,7 @@ Erik Kizior, Ben Nguyen, Deepro Pasha, Erick Rodriguez (Stanford University, CS2
 Win rates in 4-player games against three copies of each bot, 1,600 new games per cell. 25% is even
 strength.
 
+
 ## How it works
 
 Catan is hard for classical game engines: every turn starts with a dice roll, opponents' cards are
